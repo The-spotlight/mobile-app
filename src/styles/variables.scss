@@ -1,0 +1,50 @@
+/**
+ * 全局 SCSS 变量
+ * 支持深色/浅色模式切换
+ */
+
+:root {
+  --primary-color: #1989fa;
+  --success-color: #07c160;
+  --warning-color: #ff976a;
+  --danger-color: #ee0a24;
+  
+  --bg-color: #f7f8fa;
+  --bg-color-page: #f7f8fa;
+  --bg-color-card: #ffffff;
+  
+  --text-color: #323233;
+  --text-color-secondary: #646566;
+  --text-color-tertiary: #969799;
+  
+  --border-color: #ebedf0;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --scan-icon-bg: rgba(25, 137, 250, 0.12);
+  --header-gradient-start: var(--primary-color);
+  --header-gradient-end: #0d6efd;
+  --avatar-border: transparent;
+}
+
+[data-theme='dark'] {
+  --primary-color: #5b9cf5;
+  --success-color: #4a9d6e;
+  --warning-color: #c97d5a;
+  --danger-color: #c45c5c;
+  
+  --bg-color: #0d0d0d;
+  --bg-color-page: #0d0d0d;
+  --bg-color-card: #1a1a1c;
+  
+  --text-color: #e8e8e8;
+  --text-color-secondary: #a0a0a0;
+  --text-color-tertiary: #6b6b6b;
+  
+  --border-color: #2a2a2c;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --scan-icon-bg: rgba(91, 156, 245, 0.15);
+  
+  /* 深色模式专用：头部、按钮等 */
+  --header-gradient-start: #2a3a4d;
+  --header-gradient-end: #1e2a38;
+  --avatar-border: rgba(255, 255, 255, 0.15);
+}
